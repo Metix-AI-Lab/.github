@@ -1,11 +1,11 @@
 # Metix AI Lab
 
-Find employer-posted internships, new graduate roles and US tech jobs with H-1B sponsorship evidence. Each career field has an independent repository with a job table, direct application links and a complete CSV.
+Find a short list of fresh internships and new grad openings in the US and Canada. Each pick links to the employer and shows why it earned a place.
 
 | Browse | Project |
 | --- | --- |
-| All 34 career-field lists | [Daily job directory](https://github.com/Metix-AI-Lab/daily-job-lists) |
-| Internships across 17 fields | [2026 Internship](https://github.com/Metix-AI-Lab/2026-Internship) |
-| US jobs with sponsorship evidence | [Daily H-1B Jobs in Tech](https://github.com/Metix-AI-Lab/Daily-H1B-Jobs-In-Tech) |
+| Up to 8 picks across 17 fields | [Latest job picks](https://github.com/Metix-AI-Lab/daily-job-lists) |
+| Up to 8 internship picks | [2026 Internship](https://github.com/Metix-AI-Lab/2026-Internship) |
+| Up to 3 US tech roles with H-1B evidence | [Daily H-1B Jobs in Tech](https://github.com/Metix-AI-Lab/Daily-H1B-Jobs-In-Tech) |
 
-[View all repositories](https://github.com/orgs/Metix-AI-Lab/repositories) · [Metix AI](https://metix.ai/)
+[Browse the individual repositories](https://github.com/orgs/Metix-AI-Lab/repositories) · [Metix AI](https://metix.ai/)
